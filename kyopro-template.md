@@ -42,7 +42,7 @@
 ##### `position mv[4] = {{0, -1}, {1, 0}, {0, 1}, {-1, 0}};`
 　`y`軸の正を下、`x`軸の正を右とすると、それぞれ上、右、下、左を指す。(時計盤で0時、3時、6時、9時)
 　グリッド上の4近傍の探索が`for(auto vc: mv)`だけで書けるようになります。
-##### double euclidean(position first, position second)
+##### `double euclidean(position first, position second)`
 　2点間のユークリッド距離。殆ど使わないけど、たまにかなり便利。
 
-unfinished
+_まだ書きかけ。_
