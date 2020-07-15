@@ -44,3 +44,5 @@
 　グリッド上の4近傍の探索が`for(auto vc: mv)`だけで書けるようになります。
 ##### double euclidean(position first, position second)
 　2点間のユークリッド距離。殆ど使わないけど、たまにかなり便利。
+
+unfinished
